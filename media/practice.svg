@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="320">
+  <!-- Torso stays still. -->
+  <rect x="38" y="46" width="56" height="62" rx="12" fill="#ad3d39"/>
+  <circle cx="52" cy="30" r="15" fill="#efb9a2"/>
+
+  <!-- Sleeve and arm move together. -->
+  <g>
+    <rect x="38" y="52" width="18" height="46" rx="9" fill="#efb9a2"/>
+    <circle cx="47" cy="52" r="11" fill="#bb4741"/>
+    <animateTransform attributeName="transform" type="translate"
+      dur="3s" repeatCount="indefinite"
+      keyTimes="0;.25;.5;.75;1"
+      values="0 0;0 -8;-6 -4;-6 2;0 0"/>
+  </g>
+</svg>

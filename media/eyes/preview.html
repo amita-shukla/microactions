@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Micro Actions · Eye exercises</title>
+  <style>
+    body { margin: 0; background: #f7f5f4; color: #29282b; font: 16px/1.5 system-ui, sans-serif; }
+    main { max-width: 1060px; margin: auto; padding: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+    article { background: white; border: 1px solid #e6e2e1; border-radius: 22px; padding: 18px; }
+    h2 { margin: 0; line-height: 1.2; }
+    .category { color: #92312e; font-weight: 600; }
+    .duration { margin: .5em 0; }
+    img { display: block; width: 100%; height: auto; }
+    ol { padding-inline-start: 1.4em; }
+    li + li { margin-top: .5em; }
+    button { background: #92312e; color: white; border: 0; border-radius: 12px; padding: 12px 16px; font: inherit; cursor: pointer; }
+    .countdown { margin-inline-start: .5em; font-variant-numeric: tabular-nums; }
+    .timer-hint { margin-bottom: 0; }
+    .status { margin: .5em 0 0; }
+    .status:empty { margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Eye exercise previews</h1>
+    <div class="grid">
+      <!-- cards:start -->
+      <article id="eye-distance" aria-labelledby="distance-title">
+        <p class="category">Eye exercises</p>
+        <h2 id="distance-title">Look into the distance</h2>
+        <p class="duration">About 25 seconds</p>
+        <img src="eye-distance.svg" width="480" height="340" alt="" />
+        <ol>
+          <li>Pick something about 6 metres (20 feet) away, or as far away as you comfortably can.</li>
+          <li>Look away from the screen and rest your gaze there for 20 seconds.</li>
+        </ol>
+        <button type="button" data-seconds="20" aria-describedby="timer-hint">Start 20-second timer</button>
+        <span class="countdown" aria-hidden="true"></span>
+        <p class="timer-hint" id="timer-hint">You can look away as soon as you start. The timer plays a soft chime if sound is available.</p>
+        <p class="status" role="status"></p>
+      </article>
+      <article id="eye-blink" aria-labelledby="blink-title">
+        <p class="category">Eye exercises</p>
+        <h2 id="blink-title">Slow blinks</h2>
+        <p class="duration">About 10 seconds</p>
+        <img src="eye-blink.svg" width="480" height="340" alt="" />
+        <ol>
+          <li>Look away from the screen.</li>
+          <li>Close your eyes gently, then open them again. Don’t squeeze.</li>
+          <li>Repeat slowly 5 times.</li>
+        </ol>
+      </article>
+      <!-- cards:end -->
+    </div>
+  </main>
+  <script>
+    const button = document.querySelector('[data-seconds]');
+    const countdown = document.querySelector('.countdown');
+    const status = document.querySelector('.status');
+    const seconds = Number(button.dataset.seconds);
+    const startLabel = button.textContent;
+    let interval;
+    let audio;
+    let chime;
+
+    function stop(message) {
+      clearInterval(interval);
+      interval = undefined;
+      button.textContent = startLabel;
+      countdown.textContent = '';
+      status.textContent = message;
+    }
+
+    function scheduleChime() {
+      // Prepare audio in the click handler; browsers may block audio started later.
+      try {
+        const Audio = window.AudioContext || window.webkitAudioContext;
+        if (!Audio) return;
+        audio = audio || new Audio();
+        audio.resume().catch(() => {});
+        const tone = audio.createOscillator();
+        const volume = audio.createGain();
+        const end = audio.currentTime + seconds;
+        tone.frequency.value = 660;
+        tone.connect(volume).connect(audio.destination);
+        volume.gain.setValueAtTime(0, end);
+        volume.gain.linearRampToValueAtTime(.08, end + .04);
+        volume.gain.exponentialRampToValueAtTime(.001, end + .4);
+        tone.onended = () => {
+          tone.disconnect();
+          volume.disconnect();
+          if (chime === tone) chime = undefined;
+        };
+        tone.start(end);
+        tone.stop(end + .4);
+        chime = tone;
+      } catch {
+        // The visible countdown still works when audio isn't available.
+      }
+    }
+
+    button.addEventListener('click', () => {
+      if (interval !== undefined) {
+        if (chime) chime.stop();
+        stop('Timer stopped.');
+        return;
+      }
+      if (chime) chime.stop();
+      const deadline = performance.now() + seconds * 1000;
+      scheduleChime();
+      button.textContent = 'Stop timer';
+      status.textContent = 'Timer started.';
+
+      // Derive the remaining time from the deadline so late ticks don't extend a break.
+      const update = () => {
+        const remaining = Math.ceil((deadline - performance.now()) / 1000);
+        if (remaining > 0) countdown.textContent = `${remaining} s`;
+        else stop(`${seconds} seconds complete.`);
+      };
+      interval = setInterval(update, 100);
+      update();
+    });
+  </script>
+</body>
+</html>

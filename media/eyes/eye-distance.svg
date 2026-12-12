@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 480 340" role="img" aria-labelledby="title">
+  <title id="title">Lift your gaze from the screen to a tree outside</title>
+  <style>
+    .near { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .near { animation: near 5s ease-in-out infinite; }
+      .far { animation: far 5s ease-in-out infinite; }
+      .pupil { animation: gaze 5s ease-in-out infinite; }
+    }
+    /* Hold the distant pose longer; both ends match for a seamless loop. */
+    @keyframes near { 0%, 19%, 100% { opacity: 1; } 32%, 85% { opacity: 0; } }
+    @keyframes far { 0%, 19%, 100% { opacity: 0; } 32%, 85% { opacity: 1; } }
+    @keyframes gaze {
+      0%, 19%, 100% { transform: translate(-2px, 3px); }
+      32%, 85% { transform: translate(0, 0); }
+    }
+  </style>
+  <!-- White canvas, brick-red shirt, and flat skin and hair fills match Mobility. -->
+  <rect width="480" height="340" rx="26" fill="#ffffff"/>
+  <!-- The window sits above the nearby monitor, so the two gaze directions read clearly. -->
+  <rect x="287" y="35" width="140" height="117" rx="17" fill="#f4f2f1" stroke="#e9e3df" stroke-width="2"/>
+  <rect x="296" y="44" width="122" height="99" rx="10" fill="#ffffff"/>
+  <path d="M296 119q27-29 56-3 25-32 66-11v28q0 10-10 10H306q-10 0-10-10Z" fill="#efebea"/>
+  <path d="M373 127V96" fill="none" stroke="#777078" stroke-width="3" stroke-linecap="round"/>
+  <path d="M373 64c-12 0-22 15-22 27a22 18 0 0 0 44 0c0-12-10-27-22-27Z" fill="#d6ceca"/>
+  <path d="M283 152h148M197 272h238" fill="none" stroke="#e9e3df" stroke-width="3" stroke-linecap="round"/>
+  <path d="M249 171h84l-13 68h-84Z" fill="#383639" stroke-linejoin="round"/>
+  <path d="m254 182-8 45h66l8-45Z" fill="#f4f2f1"/>
+  <path d="M281 239v20m-20 1h42" fill="none" stroke="#9c9b9f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M46 288c4-56 26-86 59-93l35 2c23 13 43 40 56 91Z" fill="#ad3d39"/>
+  <path d="m106 167-5 34c8 17 26 26 43 11l-2-36Z" fill="#e5aa92"/>
+  <path d="M99 118c11-22 54-22 65 5 4 9 2 15 9 22l8 8-11 5v10c0 11-7 17-17 17-15 0-28-3-39-15-13-15-22-38-15-52Z" fill="#efb9a2"/>
+  <path d="M105 163c-17-10-22-24-20-41 3-28 29-39 49-36 19 2 30 12 35 26-12 5-28 3-36-2-3 14-10 21-19 25-10-3-15 9-9 16Z" fill="#171719"/>
+  <path d="M147 128q8-5 16-2m-10 42h10" fill="none" stroke="#5c3a34" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="157" cy="138" rx="8" ry="6" fill="#fff4ef"/>
+  <circle class="pupil" cx="160" cy="136" r="3" fill="#171719"/>
+  <g fill="none" stroke-linecap="round">
+    <path class="near" d="M183 150q39 9 74 46" stroke="#777078" stroke-width="2.5" stroke-dasharray="3 9"/>
+    <path class="far" d="M184 132q89-39 164-43" stroke="#92312e" stroke-width="2.5" stroke-dasharray="3 9"/>
+    <circle class="far" cx="373" cy="87" r="26" stroke="#92312e" stroke-width="2.5"/>
+  </g>
+</svg>

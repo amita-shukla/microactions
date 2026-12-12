@@ -1,0 +1,14 @@
+[
+  {
+    "id": "drink-water",
+    "title": "Drink water",
+    "category": "hydration",
+    "estimatedSeconds": 30,
+    "media": {"svg": "glass-of-water.svg", "width": 120, "height": 120},
+    "instructions": [
+      "Fill a glass with drinking water, or grab your water bottle.",
+      "Take a few comfortable sips. You don’t need to finish the glass.",
+      "Put the glass or bottle within reach for later."
+    ]
+  }
+]

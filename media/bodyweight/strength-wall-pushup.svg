@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 480 340" role="img" aria-labelledby="title description">
+  <title id="title">Wall push-up</title>
+  <desc id="description">With the palms against the wall and feet flat, the person bends the elbows to bring the chest toward the wall, then presses back in a straight line.</desc>
+  <style>
+    .limb { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .leg { stroke: #efb9a2; stroke-width: 17; }
+    .shorts { stroke: #171719; stroke-width: 24; }
+    .arm { stroke: #efb9a2; stroke-width: 13; }
+    .sleeve { stroke: #bb4741; stroke-width: 18; }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+      .poster { display: inline; }
+    }
+  </style>
+  <rect width="480" height="340" rx="26" fill="#ffffff"/>
+  <path d="M338 53H384V270H338Z" fill="#f3efee"/>
+  <path d="M76 271H404M338 53V270" fill="none" stroke="#cec4c0" stroke-width="2"/>
+  <!-- Shoes and palms are outside the animated group and stay planted. -->
+  <path d="M148 259Q153 254 158 258L176 262Q181 266 177 269H148Z" fill="#803431"/>
+  <path d="M158 259Q163 254 168 258L188 263Q194 267 188 271H158Z" fill="#92312e"/>
+  <g class="motion">
+    <path class="limb leg" data-part="far-leg" style="stroke:#e5aa92;stroke-width:14" d="M177 190L166 223L153 258">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M177 190L166 223L153 258;M177 190L166 223L153 258;M198 198L176 228L153 258;M198 198L176 228L153 258;M177 190L166 223L153 258;M177 190L166 223L153 258"/>
+    </path>
+    <path class="limb leg" data-part="near-leg" d="M186 194L175 226L163 259">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M186 194L175 226L163 259;M186 194L175 226L163 259;M207 202L186 230L163 259;M207 202L186 230L163 259;M186 194L175 226L163 259;M186 194L175 226L163 259"/>
+    </path>
+    <path class="limb shorts" data-part="shorts" d="M186 194L177 219">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M186 194L177 219;M186 194L177 219;M207 202L192 222;M207 202L192 222;M186 194L177 219;M186 194L177 219"/>
+    </path>
+    <path class="limb arm" data-part="far-arm" style="stroke:#e5aa92" d="M207 126L268 126L330 125">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M207 126L268 126L330 125;M207 126L268 126L330 125;M245 143L296 179L330 125;M245 143L296 179L330 125;M207 126L268 126L330 125;M207 126L268 126L330 125"/>
+    </path>
+    <path fill="#ad3d39" data-part="shirt" d="M195 126Q211 118 226 132L202 195Q185 206 170 188Z">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M195 126Q211 118 226 132L202 195Q185 206 170 188Z;M195 126Q211 118 226 132L202 195Q185 206 170 188Z;M235 141Q253 138 263 155L220 208Q203 215 193 194Z;M235 141Q253 138 263 155L220 208Q203 215 193 194Z;M195 126Q211 118 226 132L202 195Q185 206 170 188Z;M195 126Q211 118 226 132L202 195Q185 206 170 188Z"/>
+    </path>
+    <path class="limb arm" data-part="near-arm" d="M211 132L271 135L332 132">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M211 132L271 135L332 132;M211 132L271 135L332 132;M249 149L299 185L332 132;M249 149L299 185L332 132;M211 132L271 135L332 132;M211 132L271 135L332 132"/>
+    </path>
+    <path class="limb sleeve" data-part="sleeve" d="M211 132L226 133">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M211 132L226 133;M211 132L226 133;M249 149L261 158;M249 149L261 158;M211 132L226 133;M211 132L226 133"/>
+    </path>
+    <path fill="#efb9a2" data-part="head" d="M210 104Q213 86 228 86Q244 88 242 105L247 112L239 114Q235 122 225 122L220 129L208 125L214 116Q208 114 210 104Z">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M210 104Q213 86 228 86Q244 88 242 105L247 112L239 114Q235 122 225 122L220 129L208 125L214 116Q208 114 210 104Z;M210 104Q213 86 228 86Q244 88 242 105L247 112L239 114Q235 122 225 122L220 129L208 125L214 116Q208 114 210 104Z;M251 121Q255 103 271 104Q286 107 283 124L287 131L279 132Q274 140 264 139L257 147L246 141L252 133Q247 131 251 121Z;M251 121Q255 103 271 104Q286 107 283 124L287 131L279 132Q274 140 264 139L257 147L246 141L252 133Q247 131 251 121Z;M210 104Q213 86 228 86Q244 88 242 105L247 112L239 114Q235 122 225 122L220 129L208 125L214 116Q208 114 210 104Z;M210 104Q213 86 228 86Q244 88 242 105L247 112L239 114Q235 122 225 122L220 129L208 125L214 116Q208 114 210 104Z"/>
+    </path>
+    <path fill="#171719" data-part="hair" d="M213 115Q204 112 207 98Q211 82 227 84Q241 83 245 96Q241 101 231 97Q226 105 219 103L216 114Z">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite" keyTimes="0;.16;.45;.57;.86;1" values="M213 115Q204 112 207 98Q211 82 227 84Q241 83 245 96Q241 101 231 97Q226 105 219 103L216 114Z;M213 115Q204 112 207 98Q211 82 227 84Q241 83 245 96Q241 101 231 97Q226 105 219 103L216 114Z;M253 132Q244 128 248 114Q253 98 269 102Q283 102 287 115Q282 120 272 115Q267 122 260 120L256 131Z;M253 132Q244 128 248 114Q253 98 269 102Q283 102 287 115Q282 120 272 115Q267 122 260 120L256 131Z;M213 115Q204 112 207 98Q211 82 227 84Q241 83 245 96Q241 101 231 97Q226 105 219 103L216 114Z;M213 115Q204 112 207 98Q211 82 227 84Q241 83 245 96Q241 101 231 97Q226 105 219 103L216 114Z"/>
+    </path>
+  </g>
+  <g class="poster" display="none">
+    <path class="limb leg" data-part="far-leg" style="stroke:#e5aa92;stroke-width:14" d="M177 190L166 223L153 258"/>
+    <path class="limb leg" data-part="near-leg" d="M186 194L175 226L163 259"/>
+    <path class="limb shorts" data-part="shorts" d="M186 194L177 219"/>
+    <path class="limb arm" data-part="far-arm" style="stroke:#e5aa92" d="M207 126L268 126L330 125"/>
+    <path fill="#ad3d39" data-part="shirt" d="M195 126Q211 118 226 132L202 195Q185 206 170 188Z"/>
+    <path class="limb arm" data-part="near-arm" d="M211 132L271 135L332 132"/>
+    <path class="limb sleeve" data-part="sleeve" d="M211 132L226 133"/>
+    <path fill="#efb9a2" data-part="head" d="M210 104Q213 86 228 86Q244 88 242 105L247 112L239 114Q235 122 225 122L220 129L208 125L214 116Q208 114 210 104Z"/>
+    <path fill="#171719" data-part="hair" d="M213 115Q204 112 207 98Q211 82 227 84Q241 83 245 96Q241 101 231 97Q226 105 219 103L216 114Z"/>
+  </g>
+  <path d="M326 125V117Q328 113 333 115L337 118V131Q333 135 326 130Z" fill="#e5aa92"/>
+  <path d="M328 133V122Q330 118 335 120L338 122V138Q334 142 328 137Z" fill="#efb9a2"/>
+  <text x="240" y="307" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="600" fill="#29282b">Bend your elbows, then push back</text>
+</svg>

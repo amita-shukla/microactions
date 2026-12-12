@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">A glass fills with water, tilts for a sip, then rests upright</title>
+  <style>
+    .stream { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .stream { animation: pour 4.4s linear both; }
+      .water-level { animation: fill-and-sip 4.4s ease-in-out both; }
+      .cup, .water-surface { transform-origin: 80px 80px; }
+      .cup { animation: sip-tilt 4.4s ease-in-out both; }
+      .water-surface { animation: keep-water-level 4.4s ease-in-out both; }
+    }
+
+    @keyframes pour {
+      0%, 3%, 42%, 100% { opacity: 0; }
+      8%, 35% { opacity: 1; }
+    }
+    @keyframes fill-and-sip {
+      0%, 5% { transform: translateY(57px); }
+      39%, 66% { transform: translateY(-20px); }
+      80%, 100% { transform: translateY(0); }
+    }
+    @keyframes sip-tilt {
+      0%, 51%, 92%, 100% { transform: rotate(0deg); }
+      66%, 80% { transform: translateY(-8px) rotate(30deg); }
+    }
+    /* Counter-rotate the surface so it stays level as the glass tilts. */
+    @keyframes keep-water-level {
+      0%, 51%, 92%, 100% { transform: rotate(0deg); }
+      66%, 80% { transform: rotate(-30deg); }
+    }
+  </style>
+  <defs>
+    <path id="glass" d="M37 24h86l-9 102a10 10 0 0 1-10 9H56a10 10 0 0 1-10-9Z"/>
+    <clipPath id="inside-glass">
+      <use href="#glass"/>
+    </clipPath>
+  </defs>
+  <rect x="4" y="4" width="152" height="152" rx="32" fill="#ecf8fa"/>
+  <ellipse cx="80" cy="140" rx="38" ry="5" fill="#d2ebef"/>
+  <g class="cup">
+    <use href="#glass" fill="#fff"/>
+    <path class="stream" d="M80 9v119" fill="none" stroke="#59bad1" stroke-width="4" stroke-linecap="round"/>
+    <g clip-path="url(#inside-glass)">
+      <g class="water-surface">
+        <g class="water-level">
+          <path d="M-40 70H30c17-6 33-6 50 0s33 6 50 0h70v90H-40Z" fill="#80d8ea"/>
+          <path d="M-40 70H30c17-6 33-6 50 0s33 6 50 0h70" fill="none" stroke="#278ca5" stroke-width="2.5"/>
+        </g>
+      </g>
+      <path d="m51 37 7 82" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="4" opacity=".8"/>
+    </g>
+    <use href="#glass" fill="none" stroke="#166578" stroke-linejoin="round" stroke-width="3"/>
+  </g>
+</svg>

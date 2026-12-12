@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Micro Actions · Bodyweight exercises</title>
+  <style>
+    body { margin: 0; background: #f7f5f4; color: #29282b; font: 16px/1.5 system-ui, sans-serif; }
+    main { max-width: 1060px; margin: auto; padding: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+    article { background: white; border: 1px solid #e6e2e1; border-radius: 22px; padding: 18px; }
+    h2 { margin: 0; line-height: 1.2; }
+    .category { color: #92312e; font-weight: 600; }
+    .duration { margin: .5em 0; }
+    img { display: block; width: 100%; height: auto; }
+    ol { padding-inline-start: 1.4em; }
+    li + li { margin-top: .5em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Bodyweight exercise previews</h1>
+    <p>Each loop shows one repetition. Move gently. Stop if it hurts.</p>
+    <div class="grid">
+      <!-- cards:start -->
+      <article id="strength-sit-to-stand" aria-labelledby="sit-to-stand-title">
+        <p class="category">Bodyweight exercises</p>
+        <h2 id="sit-to-stand-title">Chair sit-to-stand</h2>
+        <p class="duration">About 35 seconds</p>
+        <img src="strength-sit-to-stand.svg" width="480" height="340" alt="" />
+        <ol>
+          <li>Sit near the front of a stable chair that doesn't roll. Put both feet flat.</li>
+          <li>Lean forward slightly and stand up, using your hands for support if needed.</li>
+          <li>Lower back down slowly. Repeat 5 times.</li>
+        </ol>
+      </article>
+      <article id="strength-wall-pushup" aria-labelledby="wall-pushup-title">
+        <p class="category">Bodyweight exercises</p>
+        <h2 id="wall-pushup-title">Wall push-up</h2>
+        <p class="duration">About 30 seconds</p>
+        <img src="strength-wall-pushup.svg" width="480" height="340" alt="" />
+        <ol>
+          <li>Face a wall and place your palms on it at shoulder height. Step back slightly.</li>
+          <li>Keep your body straight as you bend your elbows and bring your chest toward the wall.</li>
+          <li>Push back gently. Repeat 5 times.</li>
+        </ol>
+      </article>
+      <!-- cards:end -->
+    </div>
+  </main>
+</body>
+</html>

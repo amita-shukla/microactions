@@ -1,0 +1,28 @@
+[
+  {
+    "id": "strength-sit-to-stand",
+    "title": "Chair sit-to-stand",
+    "category": "bodyweight",
+    "estimatedSeconds": 35,
+    "repetitions": 5,
+    "media": {"svg": "strength-sit-to-stand.svg", "width": 480, "height": 340},
+    "instructions": [
+      "Sit near the front of a stable chair that doesn't roll. Put both feet flat.",
+      "Lean forward slightly and stand up, using your hands for support if needed.",
+      "Lower back down slowly. Repeat 5 times."
+    ]
+  },
+  {
+    "id": "strength-wall-pushup",
+    "title": "Wall push-up",
+    "category": "bodyweight",
+    "estimatedSeconds": 30,
+    "repetitions": 5,
+    "media": {"svg": "strength-wall-pushup.svg", "width": 480, "height": 340},
+    "instructions": [
+      "Face a wall and place your palms on it at shoulder height. Step back slightly.",
+      "Keep your body straight as you bend your elbows and bring your chest toward the wall.",
+      "Push back gently. Repeat 5 times."
+    ]
+  }
+]

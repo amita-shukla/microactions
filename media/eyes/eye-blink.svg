@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 480 340" role="img" aria-labelledby="title">
+  <title id="title">Gently close both eyes and open them again without squeezing</title>
+  <style>
+    .closed { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .open {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: blink 2s ease-in-out infinite;
+      }
+      .closed { animation: lids 2s linear infinite; }
+      .still { display: none; }
+    }
+    /* Compress just the eyes. Brows and cheeks stay relaxed through the blink. */
+    @keyframes blink {
+      0%, 28%, 75%, 100% { transform: scaleY(1); opacity: 1; }
+      44%, 55% { transform: scaleY(.02); opacity: 0; }
+    }
+    @keyframes lids { 0%, 32%, 67%, 100% { opacity: 0; } 44%, 55% { opacity: 1; } }
+  </style>
+  <!-- White canvas, brick-red shirt, and flat skin and hair fills match Mobility. -->
+  <rect width="480" height="340" rx="26" fill="#ffffff"/>
+  <path d="M92 314c24-39 65-57 105-63h86c40 6 81 24 105 63Z" fill="#ad3d39"/>
+  <path d="M206 229h68v39a34 23 0 0 1-68 0Z" fill="#e5aa92"/>
+  <path d="M166 151c-19-9-24 13-16 29 4 8 10 12 20 12m144-41c19-9 24 13 16 29-4 8-10 12-20 12" fill="#e5aa92"/>
+  <path d="M160 139c0-46 31-79 80-79s80 33 80 79l-6 55c-4 37-41 65-74 65s-70-28-74-65Z" fill="#efb9a2"/>
+  <path d="M161 159c-13-17-15-51-8-73 9-27 35-45 67-49 9-2 17 2 24 3 35-6 66 8 78 35 13 27 9 62-4 84l-8-39c-23-1-52-12-66-36-17 22-43 31-74 35Z" fill="#171719"/>
+  <path d="M186 145q15-9 32-2m44 0q17-7 32 2m-55 27-4 19 8 2m-15 28h24" fill="none" stroke="#5c3a34" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="open">
+    <path d="M181 165q20-22 41 0-19 18-41 0Zm77 0q20-22 41 0-19 18-41 0Z" fill="#fff4ef" stroke="#5c3a34" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="200" cy="164" r="7" fill="#171719"/>
+    <circle cx="279" cy="164" r="7" fill="#171719"/>
+  </g>
+  <path class="closed" d="M182 165q20 13 39 0m38 0q20 13 39 0" fill="none" stroke="#5c3a34" stroke-width="3" stroke-linecap="round"/>
+  <!-- Static eye shapes illustrate the same sequence with reduced motion. -->
+  <g class="still" fill="none" stroke="#777078" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 166q18-20 36 0-18 17-36 0Zm46-1h28m-7-6 7 6-7 6"/>
+    <circle cx="62" cy="165" r="4" fill="#29282b" stroke="none"/>
+    <path d="M363 165h28m-21-6-7 6 7 6m31-4q17 12 34 0"/>
+  </g>
+</svg>

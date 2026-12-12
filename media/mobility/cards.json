@@ -1,0 +1,398 @@
+[
+  {
+    "id": "knees-to-chest",
+    "title": "Hugging knees to chest",
+    "category": "mobility",
+    "subCategory": "Floor mobility",
+    "media": {
+      "svg": "knees-to-chest/knees-to-chest.svg",
+      "gif": "knees-to-chest/knees-to-chest.gif",
+      "poster": "knees-to-chest/knees-to-chest-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 80,
+    "holdSeconds": 10,
+    "repetitions": 5,
+    "instructions": [
+      "Lie on your back with both knees bent and your feet on the floor.",
+      "Lift one knee and support it with one hand. Lift the other knee and support it with your other hand.",
+      "Gently bring both knees toward your chest. Hold for 10 seconds while breathing normally.",
+      "Soften your arms without letting go. Repeat the hug and release 5 times."
+    ]
+  },
+  {
+    "id": "leg-stretches",
+    "title": "Leg stretches",
+    "category": "mobility",
+    "subCategory": "Floor mobility",
+    "media": {
+      "svg": "leg-stretches/leg-stretches.svg",
+      "gif": "leg-stretches/leg-stretches.gif",
+      "poster": "leg-stretches/leg-stretches-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 140,
+    "holdSeconds": 10,
+    "repetitions": 5,
+    "holdsPerRepetition": 2,
+    "repetitionCue": "One repetition includes both legs.",
+    "instructions": [
+      "Lie on your back with both knees bent and your feet on the floor.",
+      "Lift one knee and support the back of your thigh just above the knee with both hands.",
+      "Gently straighten that knee as far as is comfortable. Hold for 10 seconds.",
+      "Bend and lower the leg, then switch sides. Repeat 5 times on each side."
+    ]
+  },
+  {
+    "id": "half-push-ups",
+    "title": "Half push-ups",
+    "category": "mobility",
+    "subCategory": "Floor mobility",
+    "media": {
+      "svg": "half-push-ups/half-push-ups.svg",
+      "gif": "half-push-ups/half-push-ups.gif",
+      "poster": "half-push-ups/half-push-ups-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 75,
+    "holdSeconds": 10,
+    "repetitions": 5,
+    "instructions": [
+      "Lie face down on a firm surface, with your palms under your shoulders.",
+      "Press up gently and lift your head and chest. Keep your hips on the floor and look slightly forward without straining your neck.",
+      "Hold for 10 seconds, then lower gently. Repeat 5 times."
+    ],
+    "progression": "Start with a small lift and bent elbows. As it becomes comfortable, gradually straighten your arms without lifting your hips."
+  },
+  {
+    "id": "knee-rolls",
+    "title": "Knee rolls",
+    "category": "mobility",
+    "subCategory": "Floor mobility",
+    "media": {
+      "svg": "knee-rolls/knee-rolls.svg",
+      "gif": "knee-rolls/knee-rolls.gif",
+      "poster": "knee-rolls/knee-rolls-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 125,
+    "holdSeconds": 10,
+    "repetitions": 5,
+    "holdsPerRepetition": 2,
+    "repetitionCue": "One repetition includes both directions.",
+    "instructions": [
+      "Lie on your back with your knees bent, knees and feet together.",
+      "Let both knees roll gently to one side. Keep them together and let your feet pivot together. Hold for 10 seconds.",
+      "Bring your knees back through the middle and roll to the other side. Hold for 10 seconds. Repeat 5 times on each side."
+    ]
+  },
+  {
+    "id": "arching-and-hollowing",
+    "title": "Arching and hollowing",
+    "category": "mobility",
+    "subCategory": "Floor mobility",
+    "media": {
+      "svg": "arching-and-hollowing/arching-and-hollowing.svg",
+      "gif": "arching-and-hollowing/arching-and-hollowing.gif",
+      "poster": "arching-and-hollowing/arching-and-hollowing-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 125,
+    "holdSeconds": 10,
+    "repetitions": 5,
+    "holdsPerRepetition": 2,
+    "repetitionCue": "One repetition includes rounding and gently reversing the curve.",
+    "instructions": [
+      "Start on all fours, with hands under shoulders and knees under hips.",
+      "Round your back upward and let your head relax down. Hold for 10 seconds.",
+      "Gently reverse the curve: let your belly relax, tilt your pelvis back, and look a little forward. Hold for 10 seconds. Repeat the pair 5 times."
+    ]
+  },
+  {
+    "id": "squaring-shoulders",
+    "title": "Squaring of shoulders",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "squaring-shoulders/squaring-shoulders.svg",
+      "gif": "squaring-shoulders/squaring-shoulders.gif",
+      "poster": "squaring-shoulders/squaring-shoulders-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 130,
+    "holdSeconds": 10,
+    "repetitions": 10,
+    "instructions": [
+      "Sit or stand tall with your arms relaxed at your sides.",
+      "Gently draw your shoulder blades back without arching your lower back. Keep breathing.",
+      "Hold for 10 seconds, then release fully. Repeat 10 times."
+    ],
+    "optionalCue": "If one shoulder sits lower, gently guide that shoulder up and back without forcing it."
+  },
+  {
+    "id": "shoulder-lift",
+    "title": "Shoulder lift",
+    "category": "mobility",
+    "subCategory": "Floor mobility",
+    "media": {
+      "svg": "shoulder-lift/shoulder-lift.svg",
+      "gif": "shoulder-lift/shoulder-lift.gif",
+      "poster": "shoulder-lift/shoulder-lift-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 105,
+    "holdSeconds": 20,
+    "repetitions": 4,
+    "instructions": [
+      "Lie face down on a firm surface. Rest your forehead on a folded towel or turn your head to a comfortable side. Let your arm rest by your side.",
+      "Lift the front of the shoulder a little off the surface while keeping the arm relaxed. Five centimetres is a guide, not a target to force.",
+      "Hold for 20 seconds, then lower gently. Repeat 4 times."
+    ],
+    "progression": "Keep the shoulder blade lifted and raise and lower the straight arm gently for 20 seconds. Repeat 5 times."
+  },
+  {
+    "id": "wall-shoulder-shrug",
+    "title": "Shoulder shrug",
+    "category": "mobility",
+    "subCategory": "Standing mobility",
+    "media": {
+      "svg": "wall-shoulder-shrug/wall-shoulder-shrug.svg",
+      "gif": "wall-shoulder-shrug/wall-shoulder-shrug.gif",
+      "poster": "wall-shoulder-shrug/wall-shoulder-shrug-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 125,
+    "holdSeconds": 20,
+    "repetitions": 5,
+    "instructions": [
+      "Face a wall and raise your arms into a comfortable V. Rest the little-finger sides of your hands against the wall, with your thumbs pointing back.",
+      "Shrug your shoulder blades up and let your hands slide upward. Keep breathing.",
+      "Hold for 20 seconds, then gently lower. Repeat 5 times."
+    ],
+    "progression": "If the basic movement is comfortable, gently draw the shoulder blades together while they are lifted."
+  },
+  {
+    "id": "cross-body-stretch",
+    "title": "Cross body stretch",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "cross-body-stretch/cross-body-stretch.svg",
+      "gif": "cross-body-stretch/cross-body-stretch.gif",
+      "poster": "cross-body-stretch/cross-body-stretch-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 225,
+    "holdSeconds": 20,
+    "repetitions": 5,
+    "holdsPerRepetition": 2,
+    "repetitionCue": "Five holds per arm; the time estimate includes both arms.",
+    "instructions": [
+      "Bring one arm across your chest. Use your other hand near the elbow to draw it gently closer.",
+      "Keep the stretching shoulder down. Feel a gentle stretch behind the shoulder and upper arm.",
+      "Hold for 20 seconds, then release. Repeat 5 times and switch arms."
+    ]
+  },
+  {
+    "id": "neck-tilt",
+    "title": "Neck tilt",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "neck-tilt/neck-tilt.svg",
+      "gif": "neck-tilt/neck-tilt.gif",
+      "poster": "neck-tilt/neck-tilt-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 40,
+    "holdSeconds": 5,
+    "repetitions": 5,
+    "instructions": [
+      "Gently tilt your head down, bringing your chin toward your chest as far as is comfortable.",
+      "Gently tense your neck muscles and hold for 5 seconds.",
+      "Return to neutral. Repeat 5 times."
+    ]
+  },
+  {
+    "id": "neck-tilt-side-to-side",
+    "title": "Neck tilt (side to side)",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "neck-tilt-side-to-side/neck-tilt-side-to-side.svg",
+      "gif": "neck-tilt-side-to-side/neck-tilt-side-to-side.gif",
+      "poster": "neck-tilt-side-to-side/neck-tilt-side-to-side-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 75,
+    "holdSeconds": 5,
+    "repetitions": 5,
+    "holdsPerRepetition": 2,
+    "repetitionCue": "One repetition includes both sides.",
+    "instructions": [
+      "Tilt your head toward one shoulder, leading with your ear. Keep your shoulders relaxed.",
+      "Gently tense your neck muscles and hold for 5 seconds.",
+      "Return to centre and repeat on the other side. Do 5 holds on each side."
+    ]
+  },
+  {
+    "id": "neck-turn",
+    "title": "Neck turn",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "neck-turn/neck-turn.svg",
+      "gif": "neck-turn/neck-turn.gif",
+      "poster": "neck-turn/neck-turn-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 75,
+    "holdSeconds": 5,
+    "repetitions": 5,
+    "holdsPerRepetition": 2,
+    "repetitionCue": "One repetition includes both sides.",
+    "instructions": [
+      "Turn your head toward one side. Keep your chin at the same height and move only as far as is comfortable.",
+      "Gently tense your neck muscles and hold for 5 seconds.",
+      "Return to centre and repeat on the other side. Do 5 holds on each side."
+    ]
+  },
+  {
+    "id": "neck-stretch",
+    "title": "Neck stretch",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "neck-stretch/neck-stretch.svg",
+      "gif": "neck-stretch/neck-stretch.gif",
+      "poster": "neck-stretch/neck-stretch-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 75,
+    "holdSeconds": 5,
+    "repetitions": 5,
+    "holdsPerRepetition": 2,
+    "repetitionCue": "One repetition includes the forward and backward holds.",
+    "instructions": [
+      "Keep your body upright and gently move your chin forward until you feel a stretch at the front of your neck.",
+      "Gently tense your neck muscles and hold for 5 seconds.",
+      "Return to centre, then gently move your head backward with your chin up. Hold for 5 seconds.",
+      "Return to neutral. Repeat the forward and backward pair 5 times."
+    ]
+  },
+  {
+    "id": "shoulder-rolls",
+    "title": "Shoulder rolls",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "shoulder-rolls/shoulder-rolls.svg",
+      "gif": "shoulder-rolls/shoulder-rolls.gif",
+      "poster": "shoulder-rolls/shoulder-rolls-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "prebuiltMedia": true,
+    "instructions": [
+      "Sit tall with your arms relaxed and your eyes forward.",
+      "Slowly circle both shoulders up, back, down and around.",
+      "Reverse direction: circle up, forward, down and around."
+    ]
+  },
+  {
+    "id": "wrist-exercises",
+    "title": "Wrist Exercises",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "wrist-exercises/wrist-exercises.svg",
+      "gif": "wrist-exercises/wrist-exercises.gif",
+      "poster": "wrist-exercises/wrist-exercises-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 45,
+    "posterPhase": 0.64,
+    "instructions": [
+      "Extend your arms in front of you with your palms facing down.",
+      "Slowly bend your wrists up and down for 15–20 seconds.",
+      "Then bend your wrists from side to side for another 15–20 seconds.",
+      "Repeat a few times during the day."
+    ]
+  },
+  {
+    "id": "seated-leg-lifts",
+    "title": "Seated Leg Lifts",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "seated-leg-lifts/seated-leg-lifts.svg",
+      "gif": "seated-leg-lifts/seated-leg-lifts.gif",
+      "poster": "seated-leg-lifts/seated-leg-lifts-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 240,
+    "posterPhase": 0.29,
+    "instructions": [
+      "Sit up straight with both feet flat on the floor.",
+      "Lift one foot off the floor and straighten that leg in front of you.",
+      "Hold for 5–10 seconds.",
+      "Lower your leg and repeat with the other leg.",
+      "Do 10–15 repetitions for each leg."
+    ]
+  },
+  {
+    "id": "seated-spinal-twists",
+    "title": "Seated Spinal Twists",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "seated-spinal-twists/seated-spinal-twists.svg",
+      "gif": "seated-spinal-twists/seated-spinal-twists.gif",
+      "poster": "seated-spinal-twists/seated-spinal-twists-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 70,
+    "posterPhase": 0.28,
+    "instructions": [
+      "Sit up straight in your chair with both feet flat on the floor.",
+      "Place your right hand on the outside of your left knee.",
+      "Gently turn your torso to the left. Use your hand as light support without pulling or forcing the twist.",
+      "Hold the stretch for 15–30 seconds.",
+      "Return to centre and repeat on the other side."
+    ]
+  },
+  {
+    "id": "get-up-and-move",
+    "title": "Get Up and Move!",
+    "category": "mobility",
+    "subCategory": "Standing mobility",
+    "media": {
+      "svg": "get-up-and-move/get-up-and-move.svg",
+      "gif": "get-up-and-move/get-up-and-move.gif",
+      "poster": "get-up-and-move/get-up-and-move-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 60,
+    "instructions": [
+      "Stand up and take a short break from sitting.",
+      "Walk around for about a minute, or march gently in place if space is limited."
+    ]
+  }
+]

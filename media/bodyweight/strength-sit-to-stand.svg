@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 480 340" role="img" aria-labelledby="title description">
+  <title id="title">Chair sit-to-stand</title>
+  <desc id="description">From a stable chair, the person leans slightly forward, stands with feet flat, and slowly sits back down.</desc>
+  <style>
+    .limb { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .leg { stroke: #efb9a2; stroke-width: 17; }
+    .shorts { stroke: #171719; stroke-width: 24; }
+    .arm { stroke: #efb9a2; stroke-width: 13; }
+    .sleeve { stroke: #bb4741; stroke-width: 18; }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+      .poster { display: inline; }
+    }
+  </style>
+  <rect width="480" height="340" rx="26" fill="#ffffff"/>
+  <path d="M76 271H404" fill="none" stroke="#ecebed" stroke-width="2"/>
+  <g fill="#e7dfdc" stroke="#b8aca8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M133 133L141 195V268M207 197V268" fill="none"/>
+    <rect x="123" y="126" width="19" height="56" rx="6"/>
+    <rect x="135" y="192" width="79" height="10" rx="5"/>
+  </g>
+  <!-- Shoes stay in the same position in both modes. Profile offsets expose both feet. -->
+  <path d="M224 259Q229 254 234 258L252 262Q257 266 253 269H224Z" fill="#803431"/>
+  <path d="M235 259Q240 254 245 258L265 263Q271 267 265 271H235Z" fill="#92312e"/>
+  <!-- Seated, lean, rise, stand, pause, lower, sit. The descents take longer than the rises. -->
+  <g class="motion">
+    <path class="limb leg" data-part="far-leg" style="stroke:#e5aa92;stroke-width:14" d="M175 178L231 191L229 258">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.13;.26;.40;.49;.60;.74;.88;1" values="M175 178L231 191L229 258;M175 178L231 191L229 258;M178 178L235 191L229 258;M195 155L242 194L229 258;M229 134L227 196L229 258;M229 134L227 196L229 258;M205 145L242 194L229 258;M175 178L231 191L229 258;M175 178L231 191L229 258"/>
+    </path>
+    <path class="limb leg" data-part="near-leg" d="M182 180L242 195L240 259">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.13;.26;.40;.49;.60;.74;.88;1" values="M182 180L242 195L240 259;M182 180L242 195L240 259;M185 180L246 195L240 259;M202 157L253 198L240 259;M236 136L238 198L240 259;M236 136L238 198L240 259;M212 147L253 198L240 259;M182 180L242 195L240 259;M182 180L242 195L240 259"/>
+    </path>
+    <path class="limb shorts" data-part="shorts" d="M182 180L209 187">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.13;.26;.40;.49;.60;.74;.88;1" values="M182 180L209 187;M182 180L209 187;M185 180L213 187;M202 157L225 176;M236 136L237 165;M236 136L237 165;M212 147L231 170;M182 180L209 187;M182 180L209 187"/>
+    </path>
+    <path fill="#ad3d39" data-part="shirt" d="M166 114Q181 103 196 114L198 177Q182 190 166 177Z">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.13;.26;.40;.49;.60;.74;.88;1" values="M166 114Q181 103 196 114L198 177Q182 190 166 177Z;M166 114Q181 103 196 114L198 177Q182 190 166 177Z;M193 113Q211 103 223 122L201 183Q183 190 169 175Z;M214 98Q232 88 244 107L219 160Q201 167 186 151Z;M220 72Q236 59 252 72L252 134Q236 147 220 134Z;M220 72Q236 59 252 72L252 134Q236 147 220 134Z;M221 86Q239 75 252 94L228 151Q211 157 196 142Z;M166 114Q181 103 196 114L198 177Q182 190 166 177Z;M166 114Q181 103 196 114L198 177Q182 190 166 177Z"/>
+    </path>
+    <path class="limb arm" data-part="arm" d="M183 118L190 148L222 157">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.13;.26;.40;.49;.60;.74;.88;1" values="M183 118L190 148L222 157;M183 118L190 148L222 157;M212 117L217 147L250 152;M233 101L242 132L275 133;M237 76L249 104L276 121;M237 76L249 104L276 121;M241 90L250 121L280 130;M183 118L190 148L222 157;M183 118L190 148L222 157"/>
+    </path>
+    <path class="limb sleeve" data-part="sleeve" d="M183 118L186 129">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.13;.26;.40;.49;.60;.74;.88;1" values="M183 118L186 129;M183 118L186 129;M212 117L214 128;M233 101L236 112;M237 76L241 87;M237 76L241 87;M241 90L244 101;M183 118L186 129;M183 118L186 129"/>
+    </path>
+    <path fill="#efb9a2" data-part="head" d="M167 92Q167 73 183 73Q198 73 199 92L205 98L198 101Q196 109 188 111L188 116H176V106Q167 104 167 92Z">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.13;.26;.40;.49;.60;.74;.88;1" values="M167 92Q167 73 183 73Q198 73 199 92L205 98L198 101Q196 109 188 111L188 116H176V106Q167 104 167 92Z;M167 92Q167 73 183 73Q198 73 199 92L205 98L198 101Q196 109 188 111L188 116H176V106Q167 104 167 92Z;M201 91Q201 72 217 72Q232 72 233 91L239 97L232 100Q230 108 222 110L222 115H210V105Q201 103 201 91Z;M223 74Q223 55 239 55Q254 55 255 74L261 80L254 83Q252 91 244 93L244 98H232V88Q223 86 223 74Z;M222 50Q222 31 238 31Q253 31 254 50L260 56L253 59Q251 67 243 69L243 74H231V64Q222 62 222 50Z;M222 50Q222 31 238 31Q253 31 254 50L260 56L253 59Q251 67 243 69L243 74H231V64Q222 62 222 50Z;M233 62Q233 43 249 43Q264 43 265 62L271 68L264 71Q262 79 254 81L254 86H242V76Q233 74 233 62Z;M167 92Q167 73 183 73Q198 73 199 92L205 98L198 101Q196 109 188 111L188 116H176V106Q167 104 167 92Z;M167 92Q167 73 183 73Q198 73 199 92L205 98L198 101Q196 109 188 111L188 116H176V106Q167 104 167 92Z"/>
+    </path>
+    <path fill="#171719" data-part="hair" d="M171 104Q162 101 164 86Q167 69 183 71Q197 69 201 83Q197 88 187 84Q184 92 176 91L174 102Z">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" keyTimes="0;.13;.26;.40;.49;.60;.74;.88;1" values="M171 104Q162 101 164 86Q167 69 183 71Q197 69 201 83Q197 88 187 84Q184 92 176 91L174 102Z;M171 104Q162 101 164 86Q167 69 183 71Q197 69 201 83Q197 88 187 84Q184 92 176 91L174 102Z;M205 103Q196 100 198 85Q201 68 217 70Q231 68 235 82Q231 87 221 83Q218 91 210 90L208 101Z;M227 86Q218 83 220 68Q223 51 239 53Q253 51 257 65Q253 70 243 66Q240 74 232 73L230 84Z;M226 62Q217 59 219 44Q222 27 238 29Q252 27 256 41Q252 46 242 42Q239 50 231 49L229 60Z;M226 62Q217 59 219 44Q222 27 238 29Q252 27 256 41Q252 46 242 42Q239 50 231 49L229 60Z;M237 74Q228 71 230 56Q233 39 249 41Q263 39 267 53Q263 58 253 54Q250 62 242 61L240 72Z;M171 104Q162 101 164 86Q167 69 183 71Q197 69 201 83Q197 88 187 84Q184 92 176 91L174 102Z;M171 104Q162 101 164 86Q167 69 183 71Q197 69 201 83Q197 88 187 84Q184 92 176 91L174 102Z"/>
+    </path>
+  </g>
+  <g class="poster" display="none">
+    <path class="limb leg" data-part="far-leg" style="stroke:#e5aa92;stroke-width:14" d="M175 178L231 191L229 258"/>
+    <path class="limb leg" data-part="near-leg" d="M182 180L242 195L240 259"/>
+    <path class="limb shorts" data-part="shorts" d="M182 180L209 187"/>
+    <path fill="#ad3d39" data-part="shirt" d="M166 114Q181 103 196 114L198 177Q182 190 166 177Z"/>
+    <path class="limb arm" data-part="arm" d="M183 118L190 148L222 157"/>
+    <path class="limb sleeve" data-part="sleeve" d="M183 118L186 129"/>
+    <path fill="#efb9a2" data-part="head" d="M167 92Q167 73 183 73Q198 73 199 92L205 98L198 101Q196 109 188 111L188 116H176V106Q167 104 167 92Z"/>
+    <path fill="#171719" data-part="hair" d="M171 104Q162 101 164 86Q167 69 183 71Q197 69 201 83Q197 88 187 84Q184 92 176 91L174 102Z"/>
+  </g>
+  <text x="240" y="307" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="600" fill="#29282b">Lean, stand, then sit slowly</text>
+</svg>

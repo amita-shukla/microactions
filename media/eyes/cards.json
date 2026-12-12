@@ -1,0 +1,30 @@
+[
+  {
+    "id": "eye-distance",
+    "title": "Look into the distance",
+    "category": "eyes",
+    "estimatedSeconds": 25,
+    "timer": {
+      "seconds": 20,
+      "hint": "You can look away as soon as you start. The timer plays a soft chime if sound is available."
+    },
+    "media": {"svg": "eye-distance.svg", "width": 480, "height": 340},
+    "instructions": [
+      "Pick something about 6 metres (20 feet) away, or as far away as you comfortably can.",
+      "Look away from the screen and rest your gaze there for 20 seconds."
+    ]
+  },
+  {
+    "id": "eye-blink",
+    "title": "Slow blinks",
+    "category": "eyes",
+    "estimatedSeconds": 10,
+    "repetitions": 5,
+    "media": {"svg": "eye-blink.svg", "width": 480, "height": 340},
+    "instructions": [
+      "Look away from the screen.",
+      "Close your eyes gently, then open them again. Don't squeeze.",
+      "Repeat slowly 5 times."
+    ]
+  }
+]
