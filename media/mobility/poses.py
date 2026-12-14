@@ -119,6 +119,35 @@ wall_high = pose(((205, 127), (275, 127)), STAND.middle, STAND.hips, STAND.head,
 cross_left = arms(STAND, ((243, 145), (294, 178)), ((276, 145), (247, 148)))
 cross_right = arms(STAND, ((186, 178), (237, 145)), ((233, 148), (204, 145)))
 
+# Overhead side stretch: one elbow bent behind the head, other hand holds it, torso leans.
+side_arms_up = pose(((206, 131), (274, 131)), STAND.middle, STAND.hips, STAND.head, 0,
+                    ((196, 94), (284, 94)), ((206, 58), (274, 58)),
+                    ((220, 231), (260, 231)), ((215, 263), (265, 263)))
+side_hold_left = pose(((206, 131), (274, 131)), STAND.middle, STAND.hips, STAND.head, 0,
+                      ((222, 82), (282, 96)), ((242, 98), (232, 82)),
+                      ((220, 231), (260, 231)), ((215, 263), (265, 263)))
+side_lean_right = pose(((224, 124), (290, 146)), (251, 171), STAND.hips, (268, 108), 16,
+                       ((250, 79), (298, 109)), ((266, 97), (258, 80)),
+                       ((220, 231), (260, 231)), ((215, 263), (265, 263)))
+side_hold_right = pose(((206, 131), (274, 131)), STAND.middle, STAND.hips, STAND.head, 0,
+                       ((198, 96), (258, 82)), ((248, 82), (238, 98)),
+                       ((220, 231), (260, 231)), ((215, 263), (265, 263)))
+side_lean_left = pose(((190, 146), (256, 124)), (229, 171), STAND.hips, (212, 108), -16,
+                      ((182, 109), (230, 79)), ((222, 80), (214, 97)),
+                      ((220, 231), (260, 231)), ((215, 263), (265, 263)))
+
+# Namaste stretch: palms pressed together at chest, overhead, then pushed down toward waist.
+namaste_chest = arms(STAND, ((182, 166), (298, 166)), ((237, 146), (243, 146)))
+namaste_up = pose(((206, 131), (274, 131)), STAND.middle, STAND.hips, STAND.head, 0,
+                  ((210, 92), (270, 92)), ((237, 54), (243, 54)),
+                  ((220, 231), (260, 231)), ((215, 263), (265, 263)))
+namaste_down = arms(STAND, ((182, 162), (298, 162)), ((237, 194), (243, 194)))
+
+# Shake out hands: arms relaxed slightly forward, hands oscillate rapidly.
+shake_rest = arms(STAND, ((192, 174), (288, 174)), ((186, 202), (294, 202)))
+shake_in = arms(STAND, ((192, 174), (288, 174)), ((198, 196), (282, 196)))
+shake_out = arms(STAND, ((192, 174), (288, 174)), ((174, 207), (306, 207)))
+
 NECK_PROFILE = pose(((234, 138), (246, 139)), (240, 173), ((235, 198), (245, 198)),
                     (240, 106), 0, ((233, 176), (247, 176)), ((234, 208), (248, 208)),
                     ((234, 231), (245, 231)), ((231, 263), (245, 263)))
@@ -164,6 +193,13 @@ twist_right = replace(
     face_offset=1,
 )
 
+# Both hands share one point so the interlaced grip reads as a single clasp.
+# The diagonal keeps the hands on a shoulder-centred arc between forward and overhead.
+clasp_chest = arms(CHAIR_SIDE, ((198, 158), (209, 162)), ((234, 144), (234, 144)))
+reach_forward = arms(CHAIR_SIDE, ((231, 131), (237, 133)), ((268, 134), (268, 134)))
+reach_diagonal = arms(CHAIR_SIDE, ((220, 105), (226, 108)), ((246, 82), (246, 82)))
+reach_up = arms(CHAIR_SIDE, ((195, 96), (202, 97)), ((200, 61), (200, 61)))
+
 rise_forward = pose(((218, 123), (232, 127)), (216, 152), ((209, 173), (223, 179)),
                     (235, 97), 15, ((229, 151), (247, 158)), ((241, 174), (260, 183)),
                     ((240, 205), (262, 207)), ((237, 262), (264, 262)))
@@ -174,6 +210,14 @@ march_far = arms(legs(desk_stand, ((279, 181), (259, 209)), ((259, 233), (264, 2
                  ((226, 119), (264, 116)), ((224, 147), (286, 127)))
 march_near = arms(legs(desk_stand, ((238, 204), (294, 188)), ((237, 262), (274, 240))),
                   ((243, 116), (246, 121)), ((267, 126), (241, 149)))
+
+# Standing back bend: hands on lower back, hips forward, chest and head lift gently.
+bend_start = pose(((235, 86), (252, 91)), (244, 120), ((240, 147), (253, 153)),
+                  (250, 56), 0, ((214, 118), (228, 123)), ((228, 142), (242, 147)),
+                  ((238, 204), (259, 209)), ((237, 262), (264, 262)))
+bend_arch = pose(((218, 92), (235, 97)), (248, 120), ((250, 147), (263, 153)),
+                 (225, 60), -24, ((203, 120), (217, 126)), ((229, 143), (243, 148)),
+                 ((242, 204), (263, 209)), ((237, 262), (264, 262)))
 
 # Each entry is (view, keyframes). A keyframe is (fraction, pose, caption).
 # Fractions run from 0 to 1 and control the demo, not the exercise timer.
@@ -277,6 +321,43 @@ DEMOS = {
         (.54, TWIST_SEAT, "Return to centre"), (.61, TWIST_SEAT, "Twist to your right"),
         (.76, twist_right, "Twist to your right"), (.89, twist_right, "Twist to your right"),
         (1, TWIST_SEAT, "Sit tall · feet flat"),
+    )),
+    "interlaced-arm-reach": ("chair-side", (
+        (0, clasp_chest, "Interlace fingers at chest"), (.16, reach_forward, "Push forward · palms out"),
+        (.38, reach_forward, "Push forward · palms out"), (.46, reach_diagonal, "Reach overhead"),
+        (.56, reach_up, "Reach overhead"), (.80, reach_up, "Reach overhead"),
+        (.87, reach_diagonal, "Lower and relax"), (.94, clasp_chest, "Lower and relax"),
+        (1, clasp_chest, "Interlace fingers at chest"),
+    )),
+    "overhead-side-stretch": ("front", (
+        (0, STAND, "Start tall · raise arms"), (.08, side_arms_up, "Raise both arms overhead"),
+        (.16, side_hold_left, "Hold one elbow behind head"), (.26, side_lean_right, "Lean gently to the side"),
+        (.42, side_lean_right, "Lean gently to the side"), (.50, side_arms_up, "Return to centre"),
+        (.58, side_hold_right, "Switch arms"), (.68, side_lean_left, "Lean to the other side"),
+        (.84, side_lean_left, "Lean to the other side"), (.92, side_arms_up, "Return to centre"),
+        (1, STAND, "Start tall · raise arms"),
+    )),
+    "namaste-stretch": ("front", (
+        (0, namaste_chest, "Press palms together at chest"), (.12, namaste_chest, "Press palms together at chest"),
+        (.24, namaste_up, "Raise hands overhead"), (.44, namaste_up, "Raise hands overhead"),
+        (.54, namaste_chest, "Return to chest · fingers down"), (.66, namaste_down, "Push hands toward waist"),
+        (.86, namaste_down, "Push hands toward waist"), (1, namaste_chest, "Press palms together at chest"),
+    )),
+    "standing-back-bend": ("side", (
+        (0, desk_stand, "Stand tall · feet hip-width"), (.14, bend_start, "Hands on lower back"),
+        (.32, bend_arch, "Look up · arch gently"), (.68, bend_arch, "Look up · arch gently"),
+        (.86, bend_start, "Return to upright"), (1, desk_stand, "Stand tall · feet hip-width"),
+    )),
+    "shake-out-hands": ("front", (
+        (0, STAND, "Relax arms in front"), (.10, shake_rest, "Let wrists go loose"),
+        (.15, shake_in, "Shake hands quickly"), (.20, shake_out, "Shake hands quickly"),
+        (.25, shake_in, "Shake hands quickly"), (.30, shake_out, "Shake hands quickly"),
+        (.35, shake_in, "Shake hands quickly"), (.40, shake_out, "Shake hands quickly"),
+        (.45, shake_in, "Shake hands quickly"), (.50, shake_out, "Shake hands quickly"),
+        (.55, shake_in, "Shake hands quickly"), (.60, shake_out, "Shake hands quickly"),
+        (.65, shake_in, "Shake hands quickly"), (.70, shake_out, "Shake hands quickly"),
+        (.75, shake_in, "Shake hands quickly"), (.80, shake_out, "Shake hands quickly"),
+        (.85, shake_rest, "Let arms rest"), (1, STAND, "Relax arms in front"),
     )),
     "get-up-and-move": ("chair-side", (
         (0, CHAIR_SIDE, "Take a break from sitting"), (.11, rise_forward, "Stand up"),

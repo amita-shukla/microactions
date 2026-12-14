@@ -394,5 +394,121 @@
       "Stand up and take a short break from sitting.",
       "Walk around for about a minute, or march gently in place if space is limited."
     ]
+  },
+  {
+    "id": "interlaced-arm-reach",
+    "title": "Interlaced arm reach",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "interlaced-arm-reach/interlaced-arm-reach.svg",
+      "gif": "interlaced-arm-reach/interlaced-arm-reach.gif",
+      "poster": "interlaced-arm-reach/interlaced-arm-reach-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 30,
+    "holdSeconds": 10,
+    "repetitions": 1,
+    "holdsPerRepetition": 2,
+    "posterPhase": 0.65,
+    "instructions": [
+      "Sit or stand tall and interlace your fingers in front of your chest.",
+      "Turn your palms outward and push your arms straight out in front of you. Let your upper back round slightly. Hold for 10 seconds.",
+      "Keeping your fingers interlaced, raise your arms overhead with your palms facing up. Reach tall without shrugging your shoulders. Hold for 10 seconds.",
+      "Lower your arms and relax."
+    ]
+  },
+  {
+    "id": "overhead-side-stretch",
+    "title": "Overhead side stretch",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "overhead-side-stretch/overhead-side-stretch.svg",
+      "gif": "overhead-side-stretch/overhead-side-stretch.gif",
+      "poster": "overhead-side-stretch/overhead-side-stretch-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 30,
+    "holdSeconds": 10,
+    "repetitions": 1,
+    "holdsPerRepetition": 2,
+    "posterPhase": 0.34,
+    "instructions": [
+      "Sit or stand tall and raise both arms overhead.",
+      "Bend one elbow so that hand drops behind your head. Hold that elbow with your other hand.",
+      "Gently lean toward the side of the holding hand until you feel a stretch along your arm and side. Hold for 8–10 seconds.",
+      "Return to centre and repeat on the other side."
+    ]
+  },
+  {
+    "id": "namaste-stretch",
+    "title": "Namaste stretch",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "namaste-stretch/namaste-stretch.svg",
+      "gif": "namaste-stretch/namaste-stretch.gif",
+      "poster": "namaste-stretch/namaste-stretch-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 75,
+    "holdSeconds": 10,
+    "repetitions": 3,
+    "holdsPerRepetition": 2,
+    "repetitionCue": "One repetition includes the upward and downward holds.",
+    "instructions": [
+      "Sit or stand tall and press your palms together in front of your chest, fingers pointing up.",
+      "Keep your palms pressed together and raise your hands up overhead. Hold for 10 seconds.",
+      "Bring your hands back to your chest. Turn your fingers to point down and gently push your hands toward your waist. Hold for 10 seconds.",
+      "Return to the start. Repeat 3 times."
+    ]
+  },
+  {
+    "id": "standing-back-bend",
+    "title": "Standing back bend",
+    "category": "mobility",
+    "subCategory": "Standing mobility",
+    "media": {
+      "svg": "standing-back-bend/standing-back-bend.svg",
+      "gif": "standing-back-bend/standing-back-bend.gif",
+      "poster": "standing-back-bend/standing-back-bend-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 45,
+    "holdSeconds": 5,
+    "repetitions": 5,
+    "posterPhase": 0.50,
+    "instructions": [
+      "Stand tall with your feet hip-width apart.",
+      "Place your hands on your lower back at your waist, with your fingers pointing down.",
+      "Look up gently and arch your lower back, letting your hips move slightly forward. Bend only as far as is comfortable.",
+      "Hold for 5 seconds, then return to upright. Repeat 5 times."
+    ],
+    "optionalCue": "Keep your neck in line with your back rather than tipping your head far back."
+  },
+  {
+    "id": "shake-out-hands",
+    "title": "Shake out hands",
+    "category": "mobility",
+    "subCategory": "Seated mobility",
+    "media": {
+      "svg": "shake-out-hands/shake-out-hands.svg",
+      "gif": "shake-out-hands/shake-out-hands.gif",
+      "poster": "shake-out-hands/shake-out-hands-poster.png",
+      "width": 480,
+      "height": 340
+    },
+    "estimatedSeconds": 15,
+    "posterPhase": 0.20,
+    "instructions": [
+      "Sit or stand with your arms relaxed in front of you.",
+      "Let your wrists go loose and shake your hands quickly for 8–10 seconds.",
+      "Let your arms rest and notice your hands relax."
+    ]
   }
 ]

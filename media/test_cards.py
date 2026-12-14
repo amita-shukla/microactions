@@ -15,7 +15,7 @@ class CardCatalogTests(unittest.TestCase):
         return json.loads(path.read_text(encoding="utf-8"))
 
     def test_all_categories_have_card_metadata_with_real_media(self):
-        expected = {"mobility": 18, "eyes": 2, "bodyweight": 2, "hydration": 1}
+        expected = {"mobility": 23, "eyes": 2, "bodyweight": 2, "hydration": 1}
         ids = set()
         for category, count in expected.items():
             with self.subTest(category=category):
@@ -48,8 +48,9 @@ class CardCatalogTests(unittest.TestCase):
             "Seated mobility": {"squaring-shoulders", "cross-body-stretch", "neck-tilt",
                                 "neck-tilt-side-to-side", "neck-turn", "neck-stretch",
                                 "shoulder-rolls", "wrist-exercises", "seated-leg-lifts",
-                                "seated-spinal-twists"},
-            "Standing mobility": {"wall-shoulder-shrug", "get-up-and-move"},
+                                "seated-spinal-twists", "interlaced-arm-reach", "overhead-side-stretch",
+                                "namaste-stretch", "shake-out-hands"},
+            "Standing mobility": {"wall-shoulder-shrug", "get-up-and-move", "standing-back-bend"},
         })
 
     def test_eye_timer_is_in_catalog_and_distinct_from_estimated_card_time(self):

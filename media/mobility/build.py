@@ -235,8 +235,10 @@ def twist_head(pose):
 
 
 def body(pose, facing):
+    """Return the paths behind the head, then the near arm painted over it."""
     # SVG paints later paths on top. The far arm goes behind the shirt in
     # side views, but in front in the cross-body view so it can cover the chest.
+    # The near arm follows the head so an overhead reach stays visible in profile.
     paths = draw_leg(pose.legs[0], False, facing) + draw_leg(pose.legs[1], True, facing)
     if facing in PROFILE_VIEWS and facing != "twist-side":
         paths += draw_arm(pose.arms[0], False)
@@ -245,8 +247,10 @@ def body(pose, facing):
     paths += [(SHADE, segment(lerp(pose.head, neck_end, 0.30), neck_end, 7, 7))]
     if facing not in PROFILE_VIEWS or facing == "twist-side":
         paths += draw_arm(pose.arms[0], False)
-    paths += draw_arm(pose.arms[1], True)
-    return paths + twist_head(pose) if facing == "twist-side" else paths
+    near_arm = draw_arm(pose.arms[1], True)
+    if facing == "twist-side":
+        return paths + near_arm + twist_head(pose), []
+    return paths, near_arm
 
 
 def marks(facing, label):
@@ -345,9 +349,11 @@ def static_body(pose, facing, label):
     if facing == "wrist":
         paths = wrist_art([pose])
     else:
-        paths = "".join(map(fmt_path, body(pose, facing)))
+        behind_head, near_arm = body(pose, facing)
+        paths = "".join(map(fmt_path, behind_head))
         if facing != "twist-side":
             paths += f'<g transform="{head_transform(pose)}">{head_art(facing, pose.face_offset)}</g>'
+        paths += "".join(map(fmt_path, near_arm))
     return f"{frame_avatar(paths, facing)}{framed_marks(facing, label)}{caption(label)}"
 
 
@@ -408,23 +414,31 @@ def animated_head(poses, facing, timing):
             f'{head}</g></g>')
 
 
+def animated_paths(layers, timing):
+    # Group the same shape across all poses (e.g. the near sleeve). The browser
+    # animates its `d` coordinates, so path order and commands must stay consistent.
+    groups = []
+    for shapes in zip(*layers):
+        first_color, start = shapes[0]
+        all_paths = ";".join(path for _, path in shapes)
+        groups.append(f'<path fill="{first_color}" d="{start}">'
+                      f'<animate attributeName="d" {timing} values="{all_paths}"/></path>')
+    return groups
+
+
 def motion_svg(card, facing, keyframes):
     times = ";".join(f"{time:g}" for time, _, _ in keyframes)
     timing = f'dur="{LOOP_MS}ms" repeatCount="indefinite" keyTimes="{times}"'
     poses = [pose for _, pose, _ in keyframes]
     groups = []
-    # Group the same shape across all poses (e.g. the near sleeve). The browser
-    # animates its `d` coordinates, so path order and commands must stay consistent.
     if facing == "wrist":
         groups.append(wrist_art(poses, timing))
     else:
-        for shapes in zip(*(body(pose, facing) for pose in poses)):
-            first_color, start = shapes[0]
-            all_paths = ";".join(path for _, path in shapes)
-            groups.append(f'<path fill="{first_color}" d="{start}">'
-                          f'<animate attributeName="d" {timing} values="{all_paths}"/></path>')
+        behind_head, near_arm = zip(*(body(pose, facing) for pose in poses))
+        groups += animated_paths(behind_head, timing)
         if facing != "twist-side":
             groups.append(animated_head(poses, facing, timing))
+        groups += animated_paths(near_arm, timing)
     groups = [frame_avatar("\n".join(groups), facing)]
     # Discrete opacity switches captions and cue arrows without fading them.
     for label in dict.fromkeys(label for _, _, label in keyframes):
